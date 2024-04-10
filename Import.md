@@ -2,7 +2,12 @@ all of the migration scripts are implemented as management commands.
 
 the first step is to fetch the relations from the legacy API and write them to a `.json` file, this is done using:
 ```
-./manage.py relations
+./manage.py relations_export_to_json
+```
+
+Now do the same with the texts:
+```
+./manage.py texts_export_to_json
 ```
 
 the next step is to do the import using
